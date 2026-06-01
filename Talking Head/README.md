@@ -72,6 +72,7 @@ apt-get update -y && apt-get install -y \
     libglib2.0-0 \
     wget \
     curl
+    espeak-ng
 ```
 
 ### Step 4 — Clone LivePortrait
